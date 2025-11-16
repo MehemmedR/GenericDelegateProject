@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|c:\\users\\mehemmed\\source\\repos\\genericdelegateproject\\genericdelegateproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|solutionrelative:genericdelegateproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|c:\\users\\mehemmed\\source\\repos\\genericdelegateproject\\genericdelegateproject\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|solutionrelative:genericdelegateproject\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|c:\\users\\mehemmed\\source\\repos\\genericdelegateproject\\genericdelegateproject\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|solutionrelative:genericdelegateproject\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|c:\\users\\mehemmed\\source\\repos\\genericdelegateproject\\genericdelegateproject\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|solutionrelative:genericdelegateproject\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|c:\\users\\mehemmed\\source\\repos\\genericdelegateproject\\genericdelegateproject\\interfaces\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|solutionrelative:genericdelegateproject\\interfaces\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|c:\\users\\mehemmed\\source\\repos\\genericdelegateproject\\genericdelegateproject\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|solutionrelative:genericdelegateproject\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|c:\\users\\mehemmed\\source\\repos\\genericdelegateproject\\genericdelegateproject\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A617D5D-BAD1-458D-B1E8-D70F9714AD77}|GenericDelegateProject\\GenericDelegateProject.csproj|solutionrelative:genericdelegateproject\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "GenericDelegateProject\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Services\\ProductService.cs",
+              "RelativeToolTip": "GenericDelegateProject\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:53:08.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "GenericDelegateProject\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Services\\CategoryService.cs",
+              "RelativeToolTip": "GenericDelegateProject\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:51:22.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "GenericDelegateProject\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "GenericDelegateProject\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:50:34.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBaseService.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Interfaces\\IBaseService.cs",
+              "RelativeDocumentMoniker": "GenericDelegateProject\\Interfaces\\IBaseService.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Interfaces\\IBaseService.cs",
+              "RelativeToolTip": "GenericDelegateProject\\Interfaces\\IBaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:49:32.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "GenericDelegateProject\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Models\\Product.cs",
+              "RelativeToolTip": "GenericDelegateProject\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:47:22.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "GenericDelegateProject\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Models\\Category.cs",
+              "RelativeToolTip": "GenericDelegateProject\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:46:37.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Program.cs",
+              "RelativeDocumentMoniker": "GenericDelegateProject\\Program.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\GenericDelegateProject\\GenericDelegateProject\\Program.cs",
+              "RelativeToolTip": "GenericDelegateProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:43:53.399Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

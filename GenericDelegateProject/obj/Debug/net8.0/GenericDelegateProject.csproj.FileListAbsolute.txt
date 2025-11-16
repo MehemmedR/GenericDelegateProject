@@ -1,0 +1,14 @@
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\bin\Debug\net8.0\GenericDelegateProject.exe
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\bin\Debug\net8.0\GenericDelegateProject.deps.json
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\bin\Debug\net8.0\GenericDelegateProject.runtimeconfig.json
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\bin\Debug\net8.0\GenericDelegateProject.dll
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\bin\Debug\net8.0\GenericDelegateProject.pdb
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\GenericDelegateProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\GenericDelegateProject.AssemblyInfoInputs.cache
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\GenericDelegateProject.AssemblyInfo.cs
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\GenericDelegateProject.csproj.CoreCompileInputs.cache
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\GenericDelegateProject.dll
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\refint\GenericDelegateProject.dll
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\GenericDelegateProject.pdb
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\GenericDelegateProject.genruntimeconfig.cache
+C:\Users\mehemmed\source\repos\GenericDelegateProject\GenericDelegateProject\obj\Debug\net8.0\ref\GenericDelegateProject.dll
